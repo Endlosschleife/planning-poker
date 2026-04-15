@@ -3,6 +3,7 @@
   flex-direction: column;
   width: 90px;
   align-items: center;
+  overflow: hidden;
 
   .selection {
     flex-basis: 120px;
@@ -31,6 +32,7 @@
     position: relative;
 
     .truncate {
+      min-width: 0;
       width: 75px;
       white-space: nowrap;
       overflow: hidden;
